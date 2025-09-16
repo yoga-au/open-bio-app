@@ -1,5 +1,9 @@
+<script setup lang="ts">
+import { RouterView } from "vue-router";
+import Navbar from "./layout/Navbar.vue";
+</script>
+
 <template>
-  <div>
-    <h1>OpenStore</h1>
-  </div>
+  <Navbar />
+  <RouterView />
 </template>
