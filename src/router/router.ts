@@ -1,8 +1,8 @@
 import { createWebHistory, createRouter } from "vue-router";
 
-import HomeView from "../home/HomeView.vue";
+import EditorView from "../editor/EditorView.vue";
 
-const routes = [{ path: "/", component: HomeView }];
+const routes = [{ path: "/", component: EditorView }];
 
 export const router = createRouter({
   history: createWebHistory(),
