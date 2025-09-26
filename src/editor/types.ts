@@ -1,8 +1,13 @@
 import type { InjectionKey } from "vue";
 
+export type ContentVariantUnion = "link-button";
+
+export type BaseContent = { id: string; type: ContentVariantUnion };
+
 export type LinkButtonType = {
-  value: string;
-};
+  url: string;
+  text: string;
+} & BaseContent;
 
 export type EditorContent = Array<LinkButtonType>;
 
